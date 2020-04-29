@@ -1,0 +1,11 @@
+## [Changes since 20.4.18.0](https://github.com/FooSoft/yomichan/compare/20.4.18.0...master)
+
+* Added support for frequency data with readings. (#382, #450)
+* Added support for dictionaries with images. (#322, #446)
+* Fixed some edge cases where root popup positioning didn't work correctly from `<iframe>` elements. (#432, #460)
+* Improve status indicators on the extension badge. (#448)
+* Fixed custom Anki templates not being used. (#473, #474)
+* Fixed an issue with pitch accents not presenting the data correctly. (#469, #472)
+* Added SVG Yomichan icon. (#478)
+* Added an option to specify what the scope is for checking Anki note duplicates. (#476)
+* Source structuring and refactoring. (#442, #447, #453, #454, #463, #464, #466, #467, #481, #484)
