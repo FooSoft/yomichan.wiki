@@ -1,1 +1,1 @@
-.
+[Changelog](https://github.com/FooSoft/yomichan/wiki/Changelog)
